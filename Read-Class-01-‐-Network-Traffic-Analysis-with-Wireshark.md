@@ -13,3 +13,5 @@ What is a packet? Packet is the name given to a discrete unit of data in a typic
 **What 3 high-level things does Wireshark accomplish? How could these be used for nefarious purposes? For benevolent purposes?**
 
 It's Packet Capture, Filtering, Visualization. Nefarious actors may seek out confidential data such as credit-card information, passwords, search queries, private messages, emails, financial transactions, and more. It can also be used for Network administrators investigating issues (e.g. congestion), Network security engineers seeking to discover misuse or vulnerabilities, Quality-assurance engineers who want to assess the quality of network applications, Developers who need to debug network protocols and students to learn about network protocols, network (in)security.
+
+## Things I want to know more about
